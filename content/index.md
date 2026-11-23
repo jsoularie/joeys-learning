@@ -42,10 +42,10 @@ You can add more pages to your website by adding more Markdown files to the `con
 
 ## Main Categories 
 
-- [[meal preparation-01/index|meal preparation 01]]
-- [[oil history-02/index|oil history 02]]
-- [[recovery-03/index|recovery 03]]
-- [[skincare-04/index|skincare 04]]
-- [[sleep schedule-05/index|sleep schedule 05]]
+- [[joeys-learning/content/meal preparation-01/index|meal preparation 01]]
+- [[joeys-learning/content/oil history-02/index|oil history 02]]
+- [[joeys-learning/content/recovery-03/Untitled/index|recovery 03]]
+- [[joeys-learning/content/skincare-04/index|skincare 04]]
+- [[joeys-learning/content/sleep schedule-05/index|sleep schedule 05]]
 
 
