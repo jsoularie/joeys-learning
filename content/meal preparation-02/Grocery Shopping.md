@@ -14,4 +14,3 @@ The most effective way to simplify grocery shopping is to make sure that I have 
 - Compare prices 
 - Ensure that I know what I have at home before I shop
 
-![[Pasted image 20261122173640.png]]This image shows multiple shopping lists that break down groceries into multiple categories. 

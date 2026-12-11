@@ -17,5 +17,4 @@ One of thing I'd like to stay on top of is preparing my food on the weekends. Wi
 - Ensuring I stay within my budget 
 - Having all my ingredients
 
-![[Pasted image 20261122224430.png]]This image shows what a beef centered meal prep could look like if you stuck to one dish. 
 

@@ -17,4 +17,3 @@ One of the best ways I can stay within my budget plan is to use ingredients that
 - Set a limit
 
 
-![[Pasted image 20261122170803.png]]This image gives an example on how you can make multiple meals with only a few ingredients. 

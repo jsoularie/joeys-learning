@@ -16,9 +16,6 @@ Organization matters because it allows me to use my time much more effectively. 
 - Plan meals ahead of time
 - Keep track of expiration dates
 
-![[Pasted image 20261122185150.png]]This image showcases an example of meal organization inside of a refrigerator. 
-
-
 
 
 

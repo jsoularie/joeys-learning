@@ -17,4 +17,3 @@ When choosing recipes for meal preparation, I want to find meals that are afford
 - Burgers
 - Protein Burritos
 
-![[Pasted image 20261122203944.png]]This image showcases the many different types of meals you can make with beef. 
