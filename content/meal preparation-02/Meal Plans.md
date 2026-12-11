@@ -2,7 +2,7 @@
 
 ## Creating a Meal Plan 
 
-When creating a meal plan, I first need to decide what meals I would like to eat each day. I want to be able to choose different recipes for breakfast, lunch, and dinner while making sure I have all the ingredients needed. I'd also like to  avoid repeating the same meals too often despite using the similar ingredients so i can have some variety.
+When creating a meal plan, I first need to decide what meals I would like to eat each day. I want to be able to choose different recipes for breakfast, lunch, and dinner while making sure I have all the ingredients needed. I'd also like to  avoid repeating the same meals too often despite using the similar ingredients so i can have some variety. 
 
 > "Cooking ahead of time can shape your week". 
 ## Cooking ahead of time 

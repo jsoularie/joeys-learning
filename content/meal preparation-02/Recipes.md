@@ -2,7 +2,7 @@
 
 ## Why They Matter 
 
-Recipes are an important part of meal preparation because they help me decide what meals I want to make throughout the week. Having recipes planned ahead of time allows me to know what ingredients I need and how much time I should set aside for cooking. It also helps keep my [[Budgeting]] consistent. My recipes will also give me instructions to follow, making preparing meals easier.
+Recipes are an important part of meal preparation because they help me decide what meals I want to make throughout the week. Having recipes planned ahead of time allows me to know what ingredients I need and how much time I should set aside for cooking. It also helps keep my [[Budgeting]] consistent. My recipes will also give me instructions to follow, making preparing meals easier. 
 
 > "A good meal doesn't always have to be over the top"
 ## The Right Recipes 
